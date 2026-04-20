@@ -6,7 +6,7 @@
 	"service": "app",
 	"workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
 	"features": {
-		"ghcr.io/devcontainers/features/conda:1": {},
+		"ghcr.io/devcontainers/features/conda:2": {},
 		"ghcr.io/devcontainers/features/git-lfs:1": {}
 	},
 	"mounts": [
